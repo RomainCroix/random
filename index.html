@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Random</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    background: #f4f5f7;
+    color: #1c1e21;
+    line-height: 1.6;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+  }
+  header {
+    background: #1c1e21;
+    color: #fff;
+    padding: 2rem 1.5rem;
+    text-align: center;
+  }
+  header h1 { font-size: 2rem; }
+  header p { color: #b0b3b8; margin-top: .25rem; }
+  main {
+    flex: 1;
+    max-width: 960px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+  }
+  h2 { font-size: 1.25rem; margin-bottom: 1rem; }
+  .pages {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 1rem;
+    list-style: none;
+  }
+  .card {
+    display: block;
+    background: #fff;
+    border: 1px solid #e1e4e8;
+    border-radius: 10px;
+    padding: 1.25rem;
+    text-decoration: none;
+    color: inherit;
+    transition: box-shadow .15s ease, transform .15s ease;
+  }
+  .card:hover {
+    box-shadow: 0 4px 16px rgba(0,0,0,.08);
+    transform: translateY(-2px);
+  }
+  .card h3 { font-size: 1.1rem; margin-bottom: .35rem; }
+  .card p { color: #606770; font-size: .95rem; }
+  .card .go { display: inline-block; margin-top: .75rem; color: #0969da; font-weight: 600; font-size: .9rem; }
+  footer {
+    text-align: center;
+    padding: 1.5rem;
+    color: #8a8f98;
+    font-size: .85rem;
+  }
+</style>
+</head>
+<body>
+<header>
+  <h1>Random</h1>
+  <p>Pages et expériences diverses</p>
+</header>
+<main>
+  <h2>Pages disponibles</h2>
+  <ul class="pages">
+    <li>
+      <a class="card" href="wout-van-aert/">
+        <h3>Ramon pavé de Roubaix</h3>
+        <p>Déguisement Wout Van Aert : fabriquez un ramon de carnaval en forme de pavé-trophée de Paris-Roubaix, avec animation 3D et guide pas à pas.</p>
+        <span class="go">Ouvrir la page →</span>
+      </a>
+    </li>
+  </ul>
+</main>
+<footer>
+  Site hébergé sur GitHub Pages · dépôt <a href="https://github.com/RomainCroix/random">RomainCroix/random</a>
+</footer>
+</body>
+</html>
